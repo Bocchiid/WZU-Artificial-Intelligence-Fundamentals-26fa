@@ -1,0 +1,26 @@
+{
+  "image": "predict_images\\external_selected\\automobile.jpg",
+  "predicted_class": "automobile",
+  "predicted_index": 1,
+  "confidence": 0.9148273468017578,
+  "topk": [
+    {
+      "class": "automobile",
+      "index": 1,
+      "prob": 0.9148273468017578
+    },
+    {
+      "class": "truck",
+      "index": 9,
+      "prob": 0.012457476928830147
+    },
+    {
+      "class": "airplane",
+      "index": 0,
+      "prob": 0.011316590011119843
+    }
+  ],
+  "low_confidence": false,
+  "ckpt": "runs/B/best.pth",
+  "model": "vgg19_cifar_b"
+}

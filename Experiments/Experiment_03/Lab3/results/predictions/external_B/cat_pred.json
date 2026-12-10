@@ -1,0 +1,26 @@
+{
+  "image": "predict_images\\external_selected\\cat.jpg",
+  "predicted_class": "cat",
+  "predicted_index": 3,
+  "confidence": 0.9114383459091187,
+  "topk": [
+    {
+      "class": "cat",
+      "index": 3,
+      "prob": 0.9114383459091187
+    },
+    {
+      "class": "deer",
+      "index": 4,
+      "prob": 0.010966640897095203
+    },
+    {
+      "class": "horse",
+      "index": 7,
+      "prob": 0.0108634727075696
+    }
+  ],
+  "low_confidence": false,
+  "ckpt": "runs/B/best.pth",
+  "model": "vgg19_cifar_b"
+}

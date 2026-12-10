@@ -1,0 +1,5 @@
+model,total_params,trainable_params
+vgg19,139611210,139611210
+vgg19_cifar_a,20040522,20040522
+vgg19_cifar_b,10597194,10597194
+vgg19_cifar_c,38947914,38947914

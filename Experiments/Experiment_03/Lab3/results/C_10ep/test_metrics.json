@@ -1,0 +1,26 @@
+{
+  "exp": "C",
+  "model": "vgg19_cifar_c",
+  "ckpt": "runs/C/best.pth",
+  "test_acc": 0.6965,
+  "per_class_acc": {
+    "airplane": 0.819,
+    "automobile": 0.862,
+    "bird": 0.492,
+    "cat": 0.403,
+    "deer": 0.641,
+    "dog": 0.619,
+    "frog": 0.853,
+    "horse": 0.741,
+    "ship": 0.758,
+    "truck": 0.777
+  },
+  "worst_class": "cat",
+  "worst_class_acc": 0.403,
+  "params": 38947914,
+  "epoch": 10,
+  "best_val_acc": 0.697,
+  "batch_size": 128,
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "timestamp": "2026-11-10T00:25:27"
+}

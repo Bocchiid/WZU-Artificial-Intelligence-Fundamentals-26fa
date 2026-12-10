@@ -1,0 +1,26 @@
+{
+  "image": "predict_images\\external_selected\\deer.jpg",
+  "predicted_class": "deer",
+  "predicted_index": 4,
+  "confidence": 0.9054390788078308,
+  "topk": [
+    {
+      "class": "deer",
+      "index": 4,
+      "prob": 0.9054390788078308
+    },
+    {
+      "class": "automobile",
+      "index": 1,
+      "prob": 0.011489255353808403
+    },
+    {
+      "class": "truck",
+      "index": 9,
+      "prob": 0.011274030432105064
+    }
+  ],
+  "low_confidence": false,
+  "ckpt": "runs/B/best.pth",
+  "model": "vgg19_cifar_b"
+}

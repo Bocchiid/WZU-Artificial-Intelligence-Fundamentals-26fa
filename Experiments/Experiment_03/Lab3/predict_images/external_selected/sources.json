@@ -1,0 +1,82 @@
+{
+  "airplane": {
+    "file": "airplane.jpg",
+    "source_file": "airplane_2.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Passenger_aircraft_interception_emergency_training_(7).jpg",
+    "title": "File:Passenger aircraft interception emergency training (7).jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Bundesheer Fotos"
+  },
+  "automobile": {
+    "file": "automobile.jpg",
+    "source_file": "automobile_2.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:1959_Edsel_Ranger_2-door_sedan,_front_(2022_Back_to_the_50%27s_Weekend).jpg",
+    "title": "File:1959 Edsel Ranger 2-door sedan, front (2022 Back to the 50's Weekend).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "MercurySable99"
+  },
+  "bird": {
+    "file": "bird.jpg",
+    "source_file": "bird_1.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:House_sparrow_(75133).jpg",
+    "title": "File:House sparrow (75133).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Rhododendrites"
+  },
+  "cat": {
+    "file": "cat.jpg",
+    "source_file": "cat_1.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Domestic_Cat_Face_Shot.jpg",
+    "title": "File:Domestic Cat Face Shot.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Augustus Binu : flickr"
+  },
+  "deer": {
+    "file": "deer.jpg",
+    "source_file": "deer_2.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:White-tailed_deer_(58327).jpg",
+    "title": "File:White-tailed deer (58327).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Rhododendrites"
+  },
+  "dog": {
+    "file": "dog.jpg",
+    "source_file": "dog_2.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Hausd%C3%BClmen,_Golden_Retriever_--_2022_--_5945.jpg",
+    "title": "File:Dülmen, Hausdülmen, Golden Retriever -- 2022 -- 5945.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Dietmar Rabich"
+  },
+  "frog": {
+    "file": "frog.jpg",
+    "source_file": "frog_0.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Green_Frog_Rana_clamitans_Facing_Left_3008px.jpg",
+    "title": "File:Green Frog Rana clamitans Facing Left 3008px.jpg",
+    "license": "GFDL 1.2",
+    "artist": "Photo by and (c)2007 Derek Ramsey (Ram-Man)"
+  },
+  "horse": {
+    "file": "horse.jpg",
+    "source_file": "horse_0.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Avellinese_horse_standing_in_a_Grazing_land.jpg",
+    "title": "File:Avellinese horse standing in a Grazing land.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Alessiasandra"
+  },
+  "ship": {
+    "file": "ship.jpg",
+    "source_file": "ship_0.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_a_cargo_ship.jpg",
+    "title": "File:Aerial photograph of a cargo ship.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Wilfredor"
+  },
+  "truck": {
+    "file": "truck.jpg",
+    "source_file": "truck_0.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Cargo_Truck_15.jpg",
+    "title": "File:Cargo Truck 15.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "SAgbley"
+  }
+}

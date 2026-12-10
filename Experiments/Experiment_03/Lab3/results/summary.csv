@@ -1,0 +1,4 @@
+model,params,epochs,train_time_min,best_val_acc,test_acc,worst_class,worst_class_acc,batch_size,gpu,timestamp
+vgg19_cifar_a,20040522,30,15.69,0.91,0.906,cat,0.793,128,NVIDIA GeForce RTX 3050 Laptop GPU,2026-11-11T21:17:21
+vgg19_cifar_b,10597194,30,11.79,0.9132,0.9125,cat,0.814,128,NVIDIA GeForce RTX 3050 Laptop GPU,2026-11-11T21:17:21
+vgg19_cifar_c,38947914,30,14.42,0.805,0.7997,cat,0.626,128,NVIDIA GeForce RTX 3050 Laptop GPU,2026-11-11T21:17:21

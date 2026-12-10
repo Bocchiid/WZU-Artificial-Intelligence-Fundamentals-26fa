@@ -1,0 +1,26 @@
+{
+  "image": "predict_images\\external_selected\\dog.jpg",
+  "predicted_class": "dog",
+  "predicted_index": 5,
+  "confidence": 0.877253532409668,
+  "topk": [
+    {
+      "class": "dog",
+      "index": 5,
+      "prob": 0.877253532409668
+    },
+    {
+      "class": "bird",
+      "index": 2,
+      "prob": 0.0415567122399807
+    },
+    {
+      "class": "deer",
+      "index": 4,
+      "prob": 0.015301965177059174
+    }
+  ],
+  "low_confidence": false,
+  "ckpt": "runs/B/best.pth",
+  "model": "vgg19_cifar_b"
+}

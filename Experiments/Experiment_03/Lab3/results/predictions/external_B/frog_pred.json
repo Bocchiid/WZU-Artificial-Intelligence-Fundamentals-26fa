@@ -1,0 +1,26 @@
+{
+  "image": "predict_images\\external_selected\\frog.jpg",
+  "predicted_class": "frog",
+  "predicted_index": 6,
+  "confidence": 0.9027745127677917,
+  "topk": [
+    {
+      "class": "frog",
+      "index": 6,
+      "prob": 0.9027745127677917
+    },
+    {
+      "class": "airplane",
+      "index": 0,
+      "prob": 0.012188554741442204
+    },
+    {
+      "class": "ship",
+      "index": 8,
+      "prob": 0.011672897264361382
+    }
+  ],
+  "low_confidence": false,
+  "ckpt": "runs/B/best.pth",
+  "model": "vgg19_cifar_b"
+}

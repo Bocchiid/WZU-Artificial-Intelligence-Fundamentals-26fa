@@ -1,0 +1,26 @@
+{
+  "image": "predict_images\\external_selected\\airplane.jpg",
+  "predicted_class": "airplane",
+  "predicted_index": 0,
+  "confidence": 0.9045379161834717,
+  "topk": [
+    {
+      "class": "airplane",
+      "index": 0,
+      "prob": 0.9045379161834717
+    },
+    {
+      "class": "ship",
+      "index": 8,
+      "prob": 0.015790021046996117
+    },
+    {
+      "class": "deer",
+      "index": 4,
+      "prob": 0.01237367745488882
+    }
+  ],
+  "low_confidence": false,
+  "ckpt": "runs/B/best.pth",
+  "model": "vgg19_cifar_b"
+}

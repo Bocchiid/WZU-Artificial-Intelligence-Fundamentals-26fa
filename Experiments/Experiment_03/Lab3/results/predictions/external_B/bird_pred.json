@@ -1,0 +1,26 @@
+{
+  "image": "predict_images\\external_selected\\bird.jpg",
+  "predicted_class": "bird",
+  "predicted_index": 2,
+  "confidence": 0.9109645485877991,
+  "topk": [
+    {
+      "class": "bird",
+      "index": 2,
+      "prob": 0.9109645485877991
+    },
+    {
+      "class": "dog",
+      "index": 5,
+      "prob": 0.011492576450109482
+    },
+    {
+      "class": "horse",
+      "index": 7,
+      "prob": 0.01136832870543003
+    }
+  ],
+  "low_confidence": false,
+  "ckpt": "runs/B/best.pth",
+  "model": "vgg19_cifar_b"
+}

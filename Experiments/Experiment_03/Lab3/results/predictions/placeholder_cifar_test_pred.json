@@ -1,0 +1,26 @@
+{
+  "image": "predict_images\\placeholder_cifar_test.png",
+  "predicted_class": "cat",
+  "predicted_index": 3,
+  "confidence": 0.9140769243240356,
+  "topk": [
+    {
+      "class": "cat",
+      "index": 3,
+      "prob": 0.9140769243240356
+    },
+    {
+      "class": "automobile",
+      "index": 1,
+      "prob": 0.011222833767533302
+    },
+    {
+      "class": "truck",
+      "index": 9,
+      "prob": 0.01052851788699627
+    }
+  ],
+  "low_confidence": false,
+  "ckpt": "runs/A/best.pth",
+  "model": "vgg19_cifar_a"
+}
