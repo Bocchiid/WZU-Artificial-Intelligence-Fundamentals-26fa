@@ -2,7 +2,7 @@
 
 ## WZU Artificial Intelligence Fundamentals 26fa
 ### 包含
-1. 2次实验
+1. 3次实验
 2. 4次课后调研报告
 3. 1份系统解决方案报告(大作业)
 
