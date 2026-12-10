@@ -1,0 +1,275 @@
+{
+  "n_outputs_total": 30,
+  "n_outputs_ok": 30,
+  "n_failed": 0,
+  "failure_rate": 0.0,
+  "n_judged_runs": 30,
+  "models": [
+    {
+      "id": "deepseek-v4-pro",
+      "label": "DeepSeek-V4-Pro",
+      "n": 6,
+      "chars_mean": 3570.7,
+      "completion_tokens_mean": 6234.3,
+      "reasoning_tokens_mean": 4202.7,
+      "latency_s_mean": 112.84,
+      "headings_mean": 18.0,
+      "tables_mean": 3.7,
+      "bullets_mean": 41.5,
+      "constraint_hits_mean": 3.5,
+      "length_truncated": 0,
+      "score_mean": 22.58,
+      "failures": 0,
+      "attempts": 6
+    },
+    {
+      "id": "deepseek-flash",
+      "label": "DeepSeek-Flash",
+      "n": 6,
+      "chars_mean": 2508.8,
+      "completion_tokens_mean": 4489.0,
+      "reasoning_tokens_mean": 2900.0,
+      "latency_s_mean": 30.44,
+      "headings_mean": 9.2,
+      "tables_mean": 1.7,
+      "bullets_mean": 20.5,
+      "constraint_hits_mean": 3.0,
+      "length_truncated": 0,
+      "score_mean": 23.75,
+      "failures": 0,
+      "attempts": 6
+    },
+    {
+      "id": "glm-5.4",
+      "label": "GLM-5.4",
+      "n": 6,
+      "chars_mean": 2551.7,
+      "completion_tokens_mean": 5981.8,
+      "reasoning_tokens_mean": 4423.0,
+      "latency_s_mean": 95.22,
+      "headings_mean": 11.3,
+      "tables_mean": 2.8,
+      "bullets_mean": 23.8,
+      "constraint_hits_mean": 2.67,
+      "length_truncated": 0,
+      "score_mean": 23.42,
+      "failures": 0,
+      "attempts": 6
+    },
+    {
+      "id": "kimi-k3.1-pro",
+      "label": "Kimi-K3.1-Pro",
+      "n": 6,
+      "chars_mean": 2779.2,
+      "completion_tokens_mean": 7754.8,
+      "reasoning_tokens_mean": 6048.5,
+      "latency_s_mean": 277.3,
+      "headings_mean": 9.5,
+      "tables_mean": 1.2,
+      "bullets_mean": 21.8,
+      "constraint_hits_mean": 3.17,
+      "length_truncated": 0,
+      "score_mean": 26.5,
+      "failures": 0,
+      "attempts": 6
+    },
+    {
+      "id": "doubao-seed-2.0-lite",
+      "label": "Doubao-2.0-lite",
+      "n": 6,
+      "chars_mean": 2097.0,
+      "completion_tokens_mean": 2851.2,
+      "reasoning_tokens_mean": 1534.0,
+      "latency_s_mean": 52.24,
+      "headings_mean": 9.8,
+      "tables_mean": 1.2,
+      "bullets_mean": 14.0,
+      "constraint_hits_mean": 3.5,
+      "length_truncated": 0,
+      "score_mean": 18.92,
+      "failures": 0,
+      "attempts": 6
+    }
+  ],
+  "prompts": [
+    {
+      "id": "p1",
+      "label": "P1 基础版",
+      "n": 10,
+      "chars_mean": 3745.6,
+      "completion_tokens_mean": 4357.9,
+      "reasoning_tokens_mean": 2198.0,
+      "latency_s_mean": 76.72,
+      "headings_mean": 19.6,
+      "tables_mean": 3.9,
+      "bullets_mean": 45.4,
+      "constraint_hits_mean": 2.6,
+      "length_truncated": 0,
+      "score_mean": 19.15,
+      "failures": 0,
+      "attempts": 10
+    },
+    {
+      "id": "p2",
+      "label": "P2 结构化版",
+      "n": 10,
+      "chars_mean": 1298.4,
+      "completion_tokens_mean": 2546.0,
+      "reasoning_tokens_mean": 1711.0,
+      "latency_s_mean": 46.12,
+      "headings_mean": 5.1,
+      "tables_mean": 0.3,
+      "bullets_mean": 7.5,
+      "constraint_hits_mean": 2.9,
+      "length_truncated": 0,
+      "score_mean": 21.45,
+      "failures": 0,
+      "attempts": 10
+    },
+    {
+      "id": "p3",
+      "label": "P3 约束+自检版",
+      "n": 10,
+      "chars_mean": 3060.4,
+      "completion_tokens_mean": 9482.8,
+      "reasoning_tokens_mean": 7555.9,
+      "latency_s_mean": 217.98,
+      "headings_mean": 10.0,
+      "tables_mean": 2.1,
+      "bullets_mean": 20.1,
+      "constraint_hits_mean": 4.0,
+      "length_truncated": 0,
+      "score_mean": 28.5,
+      "failures": 0,
+      "attempts": 10
+    }
+  ],
+  "cell_scores": {
+    "deepseek-v4-pro": {
+      "p1": {
+        "mean": 18.25,
+        "sd": 1.77,
+        "n": 2
+      },
+      "p2": {
+        "mean": 19.75,
+        "sd": 1.77,
+        "n": 2
+      },
+      "p3": {
+        "mean": 29.75,
+        "sd": 0.35,
+        "n": 2
+      }
+    },
+    "deepseek-flash": {
+      "p1": {
+        "mean": 19.5,
+        "sd": 0.0,
+        "n": 2
+      },
+      "p2": {
+        "mean": 23.0,
+        "sd": 2.83,
+        "n": 2
+      },
+      "p3": {
+        "mean": 28.75,
+        "sd": 1.77,
+        "n": 2
+      }
+    },
+    "glm-5.4": {
+      "p1": {
+        "mean": 19.0,
+        "sd": 2.12,
+        "n": 2
+      },
+      "p2": {
+        "mean": 21.75,
+        "sd": 1.77,
+        "n": 2
+      },
+      "p3": {
+        "mean": 29.5,
+        "sd": 0.0,
+        "n": 2
+      }
+    },
+    "kimi-k3.1-pro": {
+      "p1": {
+        "mean": 22.75,
+        "sd": 1.77,
+        "n": 2
+      },
+      "p2": {
+        "mean": 26.75,
+        "sd": 1.77,
+        "n": 2
+      },
+      "p3": {
+        "mean": 30.0,
+        "sd": 0.0,
+        "n": 2
+      }
+    },
+    "doubao-seed-2.0-lite": {
+      "p1": {
+        "mean": 16.25,
+        "sd": 1.77,
+        "n": 2
+      },
+      "p2": {
+        "mean": 16.0,
+        "sd": 0.71,
+        "n": 2
+      },
+      "p3": {
+        "mean": 24.5,
+        "sd": 0.0,
+        "n": 2
+      }
+    }
+  },
+  "dimension_means": {
+    "p1": {
+      "coverage": 3.4,
+      "depth": 3.4,
+      "actionability": 2.85,
+      "constraints": 2.25,
+      "correctness": 3.05,
+      "clarity": 4.2
+    },
+    "p2": {
+      "coverage": 3.35,
+      "depth": 4.1,
+      "actionability": 3.8,
+      "constraints": 2.9,
+      "correctness": 2.9,
+      "clarity": 4.4
+    },
+    "p3": {
+      "coverage": 4.95,
+      "depth": 4.8,
+      "actionability": 4.65,
+      "constraints": 5.0,
+      "correctness": 4.25,
+      "clarity": 4.85
+    }
+  },
+  "agreement": {
+    "n": 30,
+    "pearson": 0.873,
+    "mae": 1.87,
+    "within1": 0.567
+  },
+  "paired_tests": {
+    "p3_vs_p1": {
+      "n_pairs": 10,
+      "mean_diff": 9.35,
+      "cohen_d": 4.35,
+      "wilcoxon_p": 0.002
+    }
+  },
+  "failed_runs": []
+}

@@ -1,0 +1,32 @@
+units=30 already_done=0 out=D:\WZU-Artificial-Intelligence-Fundamentals-26fa\Experiments\Experiment_04\Lab4\results\outputs.jsonl
+[1/30] deepseek-v4-pro__p1__r1 ... ok 83.28s 6019 chars completion=5028 finish=stop
+[2/30] deepseek-v4-pro__p1__r2 ... ok 64.92s 5292 chars completion=3812 finish=stop
+[3/30] deepseek-v4-pro__p2__r1 ... ok 48.41s 1389 chars completion=2654 finish=stop
+[4/30] deepseek-v4-pro__p2__r2 ... ok 44.54s 1314 chars completion=2540 finish=stop
+[5/30] deepseek-v4-pro__p3__r1 ... ok 168.2s 3880 chars completion=9306 finish=stop
+[6/30] deepseek-v4-pro__p3__r2 ... ok 267.68s 3530 chars completion=14066 finish=stop
+[7/30] deepseek-flash__p1__r1 ... ok 25.88s 3476 chars completion=3903 finish=stop
+[8/30] deepseek-flash__p1__r2 ... ok 30.3s 3651 chars completion=4586 finish=stop
+[9/30] deepseek-flash__p2__r1 ... ok 14.64s 1244 chars completion=1938 finish=stop
+[10/30] deepseek-flash__p2__r2 ... ok 18.75s 1290 chars completion=2698 finish=stop
+[11/30] deepseek-flash__p3__r1 ... ok 40.24s 2539 chars completion=6075 finish=stop
+[12/30] deepseek-flash__p3__r2 ... ok 52.85s 2853 chars completion=7734 finish=stop
+[13/30] glm-5.4__p1__r1 ... ok 55.88s 3166 chars completion=3438 finish=stop
+[14/30] glm-5.4__p1__r2 ... ok 68.11s 3098 chars completion=4154 finish=stop
+[15/30] glm-5.4__p2__r1 ... ok 40.51s 1397 chars completion=2572 finish=stop
+[16/30] glm-5.4__p2__r2 ... ok 29.35s 1425 chars completion=1679 finish=stop
+[17/30] glm-5.4__p3__r1 ... ok 198.44s 2928 chars completion=12590 finish=stop
+[18/30] glm-5.4__p3__r2 ... ok 179.06s 3296 chars completion=11458 finish=stop
+[19/30] kimi-k3.1-pro__p1__r1 ... ok 145.95s 4221 chars completion=6118 finish=stop
+[20/30] kimi-k3.1-pro__p1__r2 ... ok 161.9s 3952 chars completion=6189 finish=stop
+[21/30] kimi-k3.1-pro__p2__r1 ... ok 83.55s 1230 chars completion=3016 finish=stop
+[22/30] kimi-k3.1-pro__p2__r2 ... ok 115.23s 1599 chars completion=4722 finish=stop
+[23/30] kimi-k3.1-pro__p3__r1 ... ok 526.16s 2678 chars completion=12135 finish=stop
+[24/30] kimi-k3.1-pro__p3__r2 ... ok 630.98s 2995 chars completion=14349 finish=stop
+[25/30] doubao-seed-2.0-lite__p1__r1 ... ok 71.16s 2397 chars completion=3154 finish=stop
+[26/30] doubao-seed-2.0-lite__p1__r2 ... ok 59.78s 2184 chars completion=3197 finish=stop
+[27/30] doubao-seed-2.0-lite__p2__r1 ... ok 30.92s 1062 chars completion=1466 finish=stop
+[28/30] doubao-seed-2.0-lite__p2__r2 ... ok 35.32s 1034 chars completion=2175 finish=stop
+[29/30] doubao-seed-2.0-lite__p3__r1 ... ok 57.57s 2962 chars completion=3510 finish=stop
+[30/30] doubao-seed-2.0-lite__p3__r2 ... ok 58.67s 2943 chars completion=3605 finish=stop
+done ok=30 fail=0 total=30

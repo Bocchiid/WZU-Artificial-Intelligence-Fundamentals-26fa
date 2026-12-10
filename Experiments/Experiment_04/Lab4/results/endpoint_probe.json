@@ -1,0 +1,86 @@
+{
+  "DeepSeek-V4-Pro": {
+    "ok": true,
+    "latency_s": 1.22,
+    "reply": "OK",
+    "usage": {
+      "prompt_tokens": 86,
+      "completion_tokens": 44,
+      "total_tokens": 130,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 42
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 86
+    }
+  },
+  "DeepSeek-Flash": {
+    "ok": true,
+    "latency_s": 0.45,
+    "reply": "OK",
+    "usage": {
+      "prompt_tokens": 33,
+      "completion_tokens": 24,
+      "total_tokens": 57,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 22
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 33
+    }
+  },
+  "GLM-5.4": {
+    "ok": true,
+    "latency_s": 4.3,
+    "reply": "OK",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 15,
+      "total_tokens": 17,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  "Kimi-K3.1-Pro": {
+    "ok": true,
+    "latency_s": 3.08,
+    "reply": "OK",
+    "usage": {
+      "completion_tokens": 43,
+      "prompt_tokens": 88,
+      "total_tokens": 131,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 27
+      }
+    }
+  },
+  "Doubao-Seed-2.0-lite": {
+    "ok": true,
+    "latency_s": 2.62,
+    "reply": "OK",
+    "usage": {
+      "completion_tokens": 22,
+      "prompt_tokens": 36,
+      "total_tokens": 58,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 21
+      }
+    }
+  }
+}
